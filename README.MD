@@ -88,15 +88,14 @@ roxiler/
 
 ### 2) Clone & install
 ```bash
-git clone https://github.com/<your-username>/roxiler-ratings.git
-cd roxiler-ratings
+git https://github.com/ankit-2222/Roxiler-Rating-System.git
+cd Roxiler-Ratings-System
 ````
 
 #### Backend
 
 ```bash
 cd server
-cp .env.example .env
 # Set DATABASE_URL, JWT_SECRET, CORS_ORIGIN and PORT in .env
 
 npm install
@@ -110,7 +109,6 @@ npm run dev
 
 ```bash
 cd client
-cp .env.example .env
 # Set VITE_API_URL=http://localhost:4000/api
 
 npm install
